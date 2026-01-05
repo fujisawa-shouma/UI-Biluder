@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_applicability">
+    <sys_ux_applicability action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <api_name>x_1781293_ui.Audience for app safety-ws</api_name>
+        <description/>
+        <name>Audience for app safety-ws</name>
+        <role_names/>
+        <roles>0762f434c31632108568f1d4e40131f8,c7623834c31632108568f1d4e4013101</roles>
+        <sys_class_name>sys_ux_applicability</sys_class_name>
+        <sys_created_by>admin_fujisawa_shouma</sys_created_by>
+        <sys_created_on>2026-01-05 01:11:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1375f43cc31632108568f1d4e4013137</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Audience for app safety-ws</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope>
+        <sys_update_name>sys_ux_applicability_1375f43cc31632108568f1d4e4013137</sys_update_name>
+        <sys_updated_by>admin_fujisawa_shouma</sys_updated_by>
+        <sys_updated_on>2026-01-05 01:11:32</sys_updated_on>
+    </sys_ux_applicability>
+</record_update>

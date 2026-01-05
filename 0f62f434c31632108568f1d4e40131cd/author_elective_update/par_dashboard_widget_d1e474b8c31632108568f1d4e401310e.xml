@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">19e474b8c31632108568f1d4e4013100</canvas>
+        <component display_value="List">7ff373544303121093711347efb8f23c</component>
+        <component_props>{"dataSources":[{"allowRealTime":true,"dataCategories":["trend","group","simple"],"filterQuery":"","id":"59e474b8c31632108568f1d4e4013150","isDatabaseView":false,"preferredVisualizations":[],"sourceType":"table","tableOrViewName":"x_1781293_ui_issue"}],"additionalGroupByConfig":[],"allowAdditionalGroupByPerMetric":false,"componentId":"","contextMenuActions":[],"description":"","emptyStateAlignment":"vertical-centered","emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateIllustration":"no-data","enableCustomEmptyState":false,"enableDrilldown":true,"enableRealTimeUpdate":false,"filterConfigurations":"@state.parFilters","headingLevel":2,"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showAdditionalGroupBySelector":false,"showFilterIcon":true,"showHeaderSeparator":false,"showHeader":true,"showLoadingIndicator":false,"wrapTitle":false,"parFilter":"","parFilterConfig":[],"allowListPagination":true,"columnLimit":0,"limit":10,"maxCharLimit":4000,"columnPreferenceKey":"","bareBorder":false,"wrapCellContent":"useLineBreaksUserPref","showPersonalization":false,"hideDotwalk":false,"showColumnReorder":false,"showColumnGrouping":false,"showColumnResizing":false,"showColumnFiltering":false,"showColumnSorting":true,"followFilters":true,"groupByField":"","showLinks":true,"showViewAll":true,"showInlineEditing":false,"table":"x_1781293_ui_issue","headerTitle":"My Work","columns":""}</component_props>
+        <h>18</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin_fujisawa_shouma</sys_created_by>
+        <sys_created_on>2026-01-05 01:08:57</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d1e474b8c31632108568f1d4e401310e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope>
+        <sys_update_name>par_dashboard_widget_d1e474b8c31632108568f1d4e401310e</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-01-05 01:08:57</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>12</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</application>
+        <file_path/>
+        <instance_id>8510514d3bb78a50baf6048aa4e45a74</instance_id>
+        <instance_name>dev284778</instance_name>
+        <name>par_dashboard_widget_d1e474b8c31632108568f1d4e401310e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">19e474b8c31632108568f1d4e4013100</canvas><component display_value="List">7ff373544303121093711347efb8f23c</component><component_props>{"dataSources":[{"allowRealTime":true,"dataCategories":["trend","group","simple"],"filterQuery":"","id":"59e474b8c31632108568f1d4e4013150","isDatabaseView":false,"preferredVisualizations":[],"sourceType":"table","tableOrViewName":"x_1781293_ui_issue"}],"additionalGroupByConfig":[],"allowAdditionalGroupByPerMetric":false,"componentId":"","contextMenuActions":[],"description":"","emptyStateAlignment":"vertical-centered","emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateIllustration":"no-data","enableCustomEmptyState":false,"enableDrilldown":true,"enableRealTimeUpdate":false,"filterConfigurations":"@state.parFilters","headingLevel":2,"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showAdditionalGroupBySelector":false,"showFilterIcon":true,"showHeaderSeparator":false,"showHeader":true,"showLoadingIndicator":false,"wrapTitle":false,"parFilter":"","parFilterConfig":[],"allowListPagination":true,"columnLimit":0,"limit":10,"maxCharLimit":4000,"columnPreferenceKey":"","bareBorder":false,"wrapCellContent":"useLineBreaksUserPref","showPersonalization":false,"hideDotwalk":false,"showColumnReorder":false,"showColumnGrouping":false,"showColumnResizing":false,"showColumnFiltering":false,"showColumnSorting":true,"followFilters":true,"groupByField":"","showLinks":true,"showViewAll":true,"showInlineEditing":false,"table":"x_1781293_ui_issue","headerTitle":"My Work","columns":""}</component_props><h>18</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin_fujisawa_shouma</sys_created_by><sys_created_on>2026-01-05 01:08:57</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d1e474b8c31632108568f1d4e401310e</sys_id><sys_mod_count>1</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package><sys_policy/><sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope><sys_update_name>par_dashboard_widget_d1e474b8c31632108568f1d4e401310e</sys_update_name><sys_updated_by>system</sys_updated_by><sys_updated_on>2026-01-05 01:08:57</sys_updated_on><visualization/><w>48</w><widget_props/><x>0</x><y>12</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>1215371471</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>0f62f434c31632108568f1d4e40131ee</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-01-05 01:08:57</sys_created_on>
+        <sys_id>51e474b8c31632108568f1d4e401315b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b8bb33b520000001</sys_recorded_at>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-01-05 01:08:57</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>51e474b8491632106efc579a8995f85a</update_guid>
+        <update_guid_history>51e474b8491632106efc579a8995f85a:1215371471,55e474b81d163210eada33449b00e310:420889023</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">29e474b8c31632108568f1d4e401318f</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-01-05 01:08:58</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>120b21f0f4dd4592b5df4801a9797141</sys_id>
+        <sys_metadata>d1e474b8c31632108568f1d4e401310e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope>
+        <sys_scope_delete display_value="">3cb256e268de43189c6c6a619ba73510</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_d1e474b8c31632108568f1d4e401310e</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_d1e474b8c31632108568f1d4e401310e">51e474b8c31632108568f1d4e401315b</sys_update_version>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-01-05 01:08:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

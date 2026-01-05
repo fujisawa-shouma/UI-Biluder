@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="canvas_user" name="canvas_user">8536f54bc713330072b211d4d8c26080</contains>
+        <role display_value="x_1781293_ui.user" name="x_1781293_ui.user">c7623834c31632108568f1d4e4013101</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin_fujisawa_shouma</sys_created_by>
+        <sys_created_on>2026-01-05 01:08:52</sys_created_on>
+        <sys_id>40e4f0b8c31632108568f1d4e4013103</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>canvas_user.x_1781293_ui.user</sys_name>
+        <sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope>
+        <sys_update_name>sys_user_role_contains_40e4f0b8c31632108568f1d4e4013103</sys_update_name>
+        <sys_updated_by>admin_fujisawa_shouma</sys_updated_by>
+        <sys_updated_on>2026-01-05 01:08:52</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>

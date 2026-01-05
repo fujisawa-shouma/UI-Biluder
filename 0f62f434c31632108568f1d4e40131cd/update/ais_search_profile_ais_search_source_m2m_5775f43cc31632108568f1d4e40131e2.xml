@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m">
+    <ais_search_profile_ais_search_source_m2m action="INSERT_OR_UPDATE">
+        <exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results>
+        <exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results>
+        <exclude_in_regular_search>false</exclude_in_regular_search>
+        <profile display_value="safety-ws Search Profile">0e75743c491632108d3b8385bf934949</profile>
+        <search_source display_value="Issue">d8e4f0b8c31632108568f1d4e4013166</search_source>
+        <sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name>
+        <sys_created_by>admin_fujisawa_shouma</sys_created_by>
+        <sys_created_on>2026-01-05 01:11:33</sys_created_on>
+        <sys_id>5775f43cc31632108568f1d4e40131e2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>safety-ws Search Profile.Issue</sys_name>
+        <sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_5775f43cc31632108568f1d4e40131e2</sys_update_name>
+        <sys_updated_by>admin_fujisawa_shouma</sys_updated_by>
+        <sys_updated_on>2026-01-05 01:11:33</sys_updated_on>
+    </ais_search_profile_ais_search_source_m2m>
+</record_update>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>Location to display the ribbon</description>
+        <name>ribbonLocation</name>
+        <page display_value="">76d430b8ec163210328947b75eb02a8e</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin_fujisawa_shouma</sys_created_by>
+        <sys_created_on>2026-01-05 01:08:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>bed430b81816321081b7c663004eb077</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ribbonLocation</sys_name>
+        <sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope>
+        <sys_update_name>sys_ux_page_property_bed430b81816321081b7c663004eb077</sys_update_name>
+        <sys_updated_by>admin_fujisawa_shouma</sys_updated_by>
+        <sys_updated_on>2026-01-05 01:08:48</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1781293_ui.76d430b8ec163210328947b75eb02a8e.root.ribbonLocation</unique_name>
+        <value>sidebar</value>
+    </sys_ux_page_property>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</application>
+        <file_path/>
+        <instance_id>8510514d3bb78a50baf6048aa4e45a74</instance_id>
+        <instance_name>dev284778</instance_name>
+        <name>sys_ux_page_property_bed430b81816321081b7c663004eb077</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>Location to display the ribbon</description><name>ribbonLocation</name><page display_value="">76d430b8ec163210328947b75eb02a8e</page><required_translations/><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin_fujisawa_shouma</sys_created_by><sys_created_on>2026-01-05 01:08:48</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>bed430b81816321081b7c663004eb077</sys_id><sys_mod_count>0</sys_mod_count><sys_name>ribbonLocation</sys_name><sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package><sys_policy/><sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope><sys_update_name>sys_ux_page_property_bed430b81816321081b7c663004eb077</sys_update_name><sys_updated_by>admin_fujisawa_shouma</sys_updated_by><sys_updated_on>2026-01-05 01:08:48</sys_updated_on><type>string</type><unique_name>x_1781293_ui.76d430b8ec163210328947b75eb02a8e.root.ribbonLocation</unique_name><value>sidebar</value></sys_ux_page_property></record_update>]]></payload>
+        <payload_hash>-1372438762</payload_hash>
+        <record_name>ribbonLocation</record_name>
+        <reverted_from/>
+        <source>b3004b21c31132108568f1d4e4013144</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-11-19 02:09:38</sys_created_on>
+        <sys_id>6755703cc31632108568f1d4e4013185</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>19a99dfe2d00000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>UX Page Property</type>
+        <update_guid>2755703c9b16321025bb59eb4f071585</update_guid>
+        <update_guid_history>2755703c9b16321025bb59eb4f071585:-1372438762</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin_fujisawa_shouma</sys_created_by>
+        <sys_created_on>2026-01-05 01:11:01</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>70a64b95effe41ee869f04091bfb9771</sys_id>
+        <sys_metadata>bed430b81816321081b7c663004eb077</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ribbonLocation</sys_name>
+        <sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope>
+        <sys_scope_delete display_value="">3cb256e268de43189c6c6a619ba73510</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_bed430b81816321081b7c663004eb077</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_bed430b81816321081b7c663004eb077">6755703cc31632108568f1d4e4013185</sys_update_version>
+        <sys_updated_by>admin_fujisawa_shouma</sys_updated_by>
+        <sys_updated_on>2026-01-05 01:11:01</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

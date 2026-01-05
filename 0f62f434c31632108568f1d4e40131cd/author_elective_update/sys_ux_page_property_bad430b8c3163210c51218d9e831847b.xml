@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>sys_ux_applicability sys_id for Workspace audience</description>
+        <name>wbApplicabilityConfigId</name>
+        <page display_value="Safety WS">76d430b8ec163210328947b75eb02a8e</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin_fujisawa_shouma</sys_created_by>
+        <sys_created_on>2026-01-05 01:08:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>bad430b8c3163210c51218d9e831847b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>wbApplicabilityConfigId</sys_name>
+        <sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope>
+        <sys_update_name>sys_ux_page_property_bad430b8c3163210c51218d9e831847b</sys_update_name>
+        <sys_updated_by>admin_fujisawa_shouma</sys_updated_by>
+        <sys_updated_on>2026-01-05 01:08:51</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1781293_ui.76d430b8ec163210328947b75eb02a8e.root.global.wbApplicabilityConfigId</unique_name>
+        <value>73d4b0b8c31632108568f1d4e4013160</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="DELETE" query="documentkey=bad430b8c3163210c51218d9e831847b"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</application>
+        <file_path/>
+        <instance_id>8510514d3bb78a50baf6048aa4e45a74</instance_id>
+        <instance_name>dev284778</instance_name>
+        <name>sys_ux_page_property_bad430b8c3163210c51218d9e831847b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>sys_ux_applicability sys_id for Workspace audience</description><name>wbApplicabilityConfigId</name><page display_value="Safety WS">76d430b8ec163210328947b75eb02a8e</page><required_translations/><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin_fujisawa_shouma</sys_created_by><sys_created_on>2026-01-05 01:08:48</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>bad430b8c3163210c51218d9e831847b</sys_id><sys_mod_count>1</sys_mod_count><sys_name>wbApplicabilityConfigId</sys_name><sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package><sys_policy/><sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope><sys_update_name>sys_ux_page_property_bad430b8c3163210c51218d9e831847b</sys_update_name><sys_updated_by>admin_fujisawa_shouma</sys_updated_by><sys_updated_on>2026-01-05 01:08:51</sys_updated_on><type>string</type><unique_name>x_1781293_ui.76d430b8ec163210328947b75eb02a8e.root.global.wbApplicabilityConfigId</unique_name><value>73d4b0b8c31632108568f1d4e4013160</value></sys_ux_page_property><sys_translated_text action="delete_multiple" query="documentkey=bad430b8c3163210c51218d9e831847b"/></record_update>]]></payload>
+        <payload_hash>345227655</payload_hash>
+        <record_name>wbApplicabilityConfigId</record_name>
+        <reverted_from/>
+        <source>80a27074c31632108568f1d4e40131be</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin_fujisawa_shouma</sys_created_by>
+        <sys_created_on>2026-01-05 01:08:51</sys_created_on>
+        <sys_id>fbd4b0b8c31632108568f1d4e4013179</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b8bb3240c0000001</sys_recorded_at>
+        <sys_updated_by>admin_fujisawa_shouma</sys_updated_by>
+        <sys_updated_on>2026-01-05 01:08:51</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>bbd4b0b82a16321003fb60bac5c99678</update_guid>
+        <update_guid_history>bbd4b0b82a16321003fb60bac5c99678:345227655,b7d4b0b8c7163210432b045547ae0e69:-1985531219</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin_fujisawa_shouma</sys_created_by>
+        <sys_created_on>2026-01-05 01:11:01</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>64e2900a89f64ac09ac138b8747a39d9</sys_id>
+        <sys_metadata>bad430b8c3163210c51218d9e831847b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>wbApplicabilityConfigId</sys_name>
+        <sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope>
+        <sys_scope_delete display_value="">3cb256e268de43189c6c6a619ba73510</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_bad430b8c3163210c51218d9e831847b</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_bad430b8c3163210c51218d9e831847b">fbd4b0b8c31632108568f1d4e4013179</sys_update_version>
+        <sys_updated_by>admin_fujisawa_shouma</sys_updated_by>
+        <sys_updated_on>2026-01-05 01:11:01</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

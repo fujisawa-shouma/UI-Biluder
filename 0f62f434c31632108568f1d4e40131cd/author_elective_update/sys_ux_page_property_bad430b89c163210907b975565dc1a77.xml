@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description/>
+        <name>actionConfigId</name>
+        <page display_value="">76d430b8ec163210328947b75eb02a8e</page>
+        <required_translations>[]</required_translations>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin_fujisawa_shouma</sys_created_by>
+        <sys_created_on>2026-01-05 01:08:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>bad430b89c163210907b975565dc1a77</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>actionConfigId</sys_name>
+        <sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope>
+        <sys_update_name>sys_ux_page_property_bad430b89c163210907b975565dc1a77</sys_update_name>
+        <sys_updated_by>admin_fujisawa_shouma</sys_updated_by>
+        <sys_updated_on>2026-01-05 01:08:48</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1781293_ui.76d430b8ec163210328947b75eb02a8e.root.actionConfigId</unique_name>
+        <value>df28e3db0f1210107d20409dc4767ee0</value>
+    </sys_ux_page_property>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</application>
+        <file_path/>
+        <instance_id>8510514d3bb78a50baf6048aa4e45a74</instance_id>
+        <instance_name>dev284778</instance_name>
+        <name>sys_ux_page_property_bad430b89c163210907b975565dc1a77</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description/><name>actionConfigId</name><page display_value="">76d430b8ec163210328947b75eb02a8e</page><required_translations>[]</required_translations><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin_fujisawa_shouma</sys_created_by><sys_created_on>2026-01-05 01:08:48</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>bad430b89c163210907b975565dc1a77</sys_id><sys_mod_count>0</sys_mod_count><sys_name>actionConfigId</sys_name><sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package><sys_policy/><sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope><sys_update_name>sys_ux_page_property_bad430b89c163210907b975565dc1a77</sys_update_name><sys_updated_by>admin_fujisawa_shouma</sys_updated_by><sys_updated_on>2026-01-05 01:08:48</sys_updated_on><type>string</type><unique_name>x_1781293_ui.76d430b8ec163210328947b75eb02a8e.root.actionConfigId</unique_name><value>df28e3db0f1210107d20409dc4767ee0</value></sys_ux_page_property></record_update>]]></payload>
+        <payload_hash>366024191</payload_hash>
+        <record_name>actionConfigId</record_name>
+        <reverted_from/>
+        <source>b3004b21c31132108568f1d4e4013144</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-11-19 02:09:38</sys_created_on>
+        <sys_id>2355703cc31632108568f1d4e4013175</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>19a99dfe2d00000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>UX Page Property</type>
+        <update_guid>ef55703c1a1632106d48b237f604a174</update_guid>
+        <update_guid_history>ef55703c1a1632106d48b237f604a174:366024191</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin_fujisawa_shouma</sys_created_by>
+        <sys_created_on>2026-01-05 01:11:01</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>8ea34d15642643508ba1acf72bf07ab9</sys_id>
+        <sys_metadata>bad430b89c163210907b975565dc1a77</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>actionConfigId</sys_name>
+        <sys_package display_value="UIビルダーテスト" source="x_1781293_ui">0f62f434c31632108568f1d4e40131cd</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="UIビルダーテスト">0f62f434c31632108568f1d4e40131cd</sys_scope>
+        <sys_scope_delete display_value="">3cb256e268de43189c6c6a619ba73510</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_bad430b89c163210907b975565dc1a77</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_bad430b89c163210907b975565dc1a77">2355703cc31632108568f1d4e4013175</sys_update_version>
+        <sys_updated_by>admin_fujisawa_shouma</sys_updated_by>
+        <sys_updated_on>2026-01-05 01:11:01</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
